@@ -802,12 +802,17 @@
     "Top 14 Pharma Stocks To Buy In India November 2026 - Samco": "UNKNOWN",
     "Markets fall in early trade after 3-day rally; Sensex tumbles 460 points - The New Indian Express": "UNKNOWN",
     "Sun Pharmaceutical Industries (NSEI:SUNPHARMA) Stock Forecast & Analyst Predictions - Simply Wall St": "UNKNOWN",
-    "Olam Group Strategic Transformation Engagement Won by Wipro 2026 - Wipro": "company-specific"
+    "Olam Group Strategic Transformation Engagement Won by Wipro 2026 - Wipro": "company-specific",
+    "TCS and Porsche AG Partner to Accelerate the Future of AI-Powered Mobility - Tata Consultancy Services": "company-specific",
+    "TCS partners with Zoho Corp\u2019s ManageEngine to supercharge sovereign cloud adoption in India - Tata Consultancy Services": "company-specific",
+    "Infosys Share Price Today Live NSE/BSE Graph & Chart - Kotak Neo": "company-specific",
+    "Infosys Unveils AI First Value Framework: Uniquely Positioned to Capture New AI Services Opportunity of Over $300 Billion - Infosys": "UNKNOWN",
+    "7-Time Grand Slam Champion Carlos Alcaraz is Infosys Global Brand Ambassador - Infosys": "UNKNOWN"
   },
   "stats": {
-    "cache_hits": 3556,
-    "llm_calls": 120,
-    "screener_hits": 1850,
+    "cache_hits": 3582,
+    "llm_calls": 122,
+    "screener_hits": 1896,
     "nse_hits": 0
   },
   "earnings_dates": {
