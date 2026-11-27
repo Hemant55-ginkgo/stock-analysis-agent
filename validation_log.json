@@ -6302,8 +6302,8 @@
     "checkpoints": {
       "day_5": {
         "date": "2026-11-27",
-        "price": null,
-        "outcome": null
+        "price": 1382.6,
+        "outcome": "UNKNOWN"
       },
       "day_10": {
         "date": "2026-12-02",
@@ -6318,7 +6318,8 @@
     },
     "notify": false,
     "confidence": "LOW",
-    "model_version": "2.0"
+    "model_version": "2.0",
+    "entry_price": null
   },
   {
     "stock": "TCS",
@@ -6330,8 +6331,8 @@
     "checkpoints": {
       "day_5": {
         "date": "2026-11-27",
-        "price": null,
-        "outcome": null
+        "price": 2572.5,
+        "outcome": "UNKNOWN"
       },
       "day_10": {
         "date": "2026-12-02",
@@ -6346,7 +6347,8 @@
     },
     "notify": false,
     "confidence": "LOW",
-    "model_version": "2.0"
+    "model_version": "2.0",
+    "entry_price": null
   },
   {
     "stock": "HDFCBANK",
@@ -6358,8 +6360,8 @@
     "checkpoints": {
       "day_5": {
         "date": "2026-11-27",
-        "price": null,
-        "outcome": null
+        "price": 857.25,
+        "outcome": "UNKNOWN"
       },
       "day_10": {
         "date": "2026-12-02",
@@ -6374,7 +6376,8 @@
     },
     "notify": false,
     "confidence": "LOW",
-    "model_version": "2.0"
+    "model_version": "2.0",
+    "entry_price": null
   },
   {
     "stock": "INFY",
@@ -6386,8 +6389,8 @@
     "checkpoints": {
       "day_5": {
         "date": "2026-11-27",
-        "price": null,
-        "outcome": null
+        "price": 1151.3,
+        "outcome": "UNKNOWN"
       },
       "day_10": {
         "date": "2026-12-02",
@@ -6402,7 +6405,8 @@
     },
     "notify": false,
     "confidence": "LOW",
-    "model_version": "2.0"
+    "model_version": "2.0",
+    "entry_price": null
   },
   {
     "stock": "ICICIBANK",
@@ -6414,8 +6418,8 @@
     "checkpoints": {
       "day_5": {
         "date": "2026-11-27",
-        "price": null,
-        "outcome": null
+        "price": 1593.4,
+        "outcome": "UNKNOWN"
       },
       "day_10": {
         "date": "2026-12-02",
@@ -6430,7 +6434,8 @@
     },
     "notify": false,
     "confidence": "LOW",
-    "model_version": "2.0"
+    "model_version": "2.0",
+    "entry_price": null
   },
   {
     "stock": "SUNPHARMA",
@@ -6442,8 +6447,8 @@
     "checkpoints": {
       "day_5": {
         "date": "2026-11-27",
-        "price": null,
-        "outcome": null
+        "price": 1899.9,
+        "outcome": "UNKNOWN"
       },
       "day_10": {
         "date": "2026-12-02",
@@ -6458,7 +6463,8 @@
     },
     "notify": false,
     "confidence": "LOW",
-    "model_version": "2.0"
+    "model_version": "2.0",
+    "entry_price": null
   },
   {
     "stock": "WIPRO",
@@ -6470,8 +6476,8 @@
     "checkpoints": {
       "day_5": {
         "date": "2026-11-27",
-        "price": null,
-        "outcome": null
+        "price": 192.1,
+        "outcome": "UNKNOWN"
       },
       "day_10": {
         "date": "2026-12-02",
@@ -6486,6 +6492,7 @@
     },
     "notify": false,
     "confidence": "LOW",
-    "model_version": "2.0"
+    "model_version": "2.0",
+    "entry_price": null
   }
 ]
