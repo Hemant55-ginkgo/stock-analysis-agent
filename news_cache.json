@@ -807,12 +807,29 @@
     "TCS partners with Zoho Corp\u2019s ManageEngine to supercharge sovereign cloud adoption in India - Tata Consultancy Services": "company-specific",
     "Infosys Share Price Today Live NSE/BSE Graph & Chart - Kotak Neo": "company-specific",
     "Infosys Unveils AI First Value Framework: Uniquely Positioned to Capture New AI Services Opportunity of Over $300 Billion - Infosys": "UNKNOWN",
-    "7-Time Grand Slam Champion Carlos Alcaraz is Infosys Global Brand Ambassador - Infosys": "UNKNOWN"
+    "7-Time Grand Slam Champion Carlos Alcaraz is Infosys Global Brand Ambassador - Infosys": "UNKNOWN",
+    "TCS Welcomes Local Partners to Letterkenny Global Delivery Centre - Tata Consultancy Services": "company-specific",
+    "Tata Consultancy Services share price - Livemint": "company-specific",
+    "NSE shares rally 38% in a month, become world's third-largest exchange; what HSBC says on NSE, BSE - Upstox": "company-specific",
+    "Infosys Limited (INFY.NS) stock price, news, quote and history - Yahoo Finance UK": "UNKNOWN",
+    "NSE rises 5.5% to enter India's top 10 most valuable companies list; overtakes L&T, LIC, Infosys - Moneycontrol.com": "UNKNOWN",
+    "NSE overtakes L&T, LIC & Infosys to enter India's top 10 by market cap - Inshorts": "UNKNOWN",
+    "NSE becomes third-largest stock exchange at about $64.1 billion market cap - India Infoline": "UNKNOWN",
+    "Infosys Stock And 2 Indian IT Exporters Facing An AI Margin Test - Simply Wall St": "UNKNOWN",
+    "Sensex Today Trades Lower | Nifty Below 25,850 | TCS & Infosys Top Losers - Equitymaster": "company-specific",
+    "Investors in Sun Pharma Advanced Research (NSE:SPARC) from three years ago are still down 26%, even after 13% gain this past week - Simply Wall St": "global",
+    "Wipro (NSEI:WIPRO) Stock Valuation, Peer Comparison & Price Targets - Simply Wall St": "company-specific",
+    "IT Major Wipro Declares \u20b96 Interim Dividend; Record Date Fixed Today - HDFC Sky": "company-specific",
+    "Wipro (WIPRO) Share Price Today (NSE), Market News - TechGraph": "company-specific",
+    "HBL Engineering (NSE:HBLENGINE), Wipro and L&T Finance Trading Volumes - Kalkine India": "UNKNOWN",
+    "Top stocks to watch today: Reliance Industries, Urban Company, Wipro shares in focus on Friday, 16 Oct | Full list - TradingView": "company-specific",
+    "Wipro ESOP Allotment: 95,503 Shares Issued on 4 Nov 2026 - Kalkine India": "company-specific",
+    "Wipro Share Price Today, Wipro Stock Price Live NSE/BSE Updates - The Economic Times": "company-specific"
   },
   "stats": {
-    "cache_hits": 3582,
-    "llm_calls": 122,
-    "screener_hits": 1896,
+    "cache_hits": 3633,
+    "llm_calls": 128,
+    "screener_hits": 1942,
     "nse_hits": 0
   },
   "earnings_dates": {
