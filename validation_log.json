@@ -6713,8 +6713,8 @@
       },
       "day_10": {
         "date": "2026-12-16",
-        "price": null,
-        "outcome": null
+        "price": 1240.0,
+        "outcome": "UNKNOWN"
       },
       "day_28": {
         "date": "2027-01-03",
@@ -6742,8 +6742,8 @@
       },
       "day_10": {
         "date": "2026-12-16",
-        "price": null,
-        "outcome": null
+        "price": 2562.1,
+        "outcome": "UNKNOWN"
       },
       "day_28": {
         "date": "2027-01-03",
@@ -6771,8 +6771,8 @@
       },
       "day_10": {
         "date": "2026-12-16",
-        "price": null,
-        "outcome": null
+        "price": 879.0,
+        "outcome": "UNKNOWN"
       },
       "day_28": {
         "date": "2027-01-03",
@@ -6800,8 +6800,8 @@
       },
       "day_10": {
         "date": "2026-12-16",
-        "price": null,
-        "outcome": null
+        "price": 1127.8,
+        "outcome": "UNKNOWN"
       },
       "day_28": {
         "date": "2027-01-03",
@@ -6829,8 +6829,8 @@
       },
       "day_10": {
         "date": "2026-12-16",
-        "price": null,
-        "outcome": null
+        "price": 1633.3,
+        "outcome": "UNKNOWN"
       },
       "day_28": {
         "date": "2027-01-03",
@@ -6858,8 +6858,8 @@
       },
       "day_10": {
         "date": "2026-12-16",
-        "price": null,
-        "outcome": null
+        "price": 2084.3,
+        "outcome": "UNKNOWN"
       },
       "day_28": {
         "date": "2027-01-03",
@@ -6887,8 +6887,8 @@
       },
       "day_10": {
         "date": "2026-12-16",
-        "price": null,
-        "outcome": null
+        "price": 188.67,
+        "outcome": "UNKNOWN"
       },
       "day_28": {
         "date": "2027-01-03",
