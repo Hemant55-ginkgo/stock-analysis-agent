@@ -929,7 +929,7 @@
   "stats": {
     "cache_hits": 4055,
     "llm_calls": 160,
-    "screener_hits": 2080,
+    "screener_hits": 2126,
     "nse_hits": 0
   },
   "earnings_dates": {
